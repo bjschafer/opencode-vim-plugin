@@ -1,0 +1,19 @@
+src/prompt-vim.ts
+  s_e93f371860c995::t_7dfa6b652686f7 371-381,430-438,713-714
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "99ee54532b7dcd1a6679bdf2c5d98f829653b2a8",
+  "prompts": {},
+  "sessions": {
+    "s_e93f371860c995": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_06b72ba65ffeK78Zs5GwL5rsae",
+        "model": "gpt-5.6-luna"
+      },
+      "human_author": "Braxton Schafer <bschafer@cloudflare.com>"
+    }
+  }
+}
